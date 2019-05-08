@@ -10,3 +10,5 @@ Use GMail sending letters to other people
 [壓縮指定目錄內的所有檔案到 zip 檔案內](https://github.com/chiisen/SimpleLibrary/wiki/%E5%A3%93%E7%B8%AE%E6%8C%87%E5%AE%9A%E7%9B%AE%E9%8C%84%E5%85%A7%E7%9A%84%E6%89%80%E6%9C%89%E6%AA%94%E6%A1%88%E5%88%B0-zip-%E6%AA%94%E6%A1%88%E5%85%A7)
 
 [利用 GMail 寄信](https://github.com/chiisen/SimpleLibrary/wiki/%E5%88%A9%E7%94%A8-GMail-%E5%AF%84%E4%BF%A1)
+
+[送出 Line 的通知訊息](https://github.com/chiisen/SimpleLibrary/wiki/%E9%80%81%E5%87%BA-Line-%E7%9A%84%E9%80%9A%E7%9F%A5%E8%A8%8A%E6%81%AF)
